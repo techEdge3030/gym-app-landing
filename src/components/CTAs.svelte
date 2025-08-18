@@ -7,6 +7,6 @@
     <p class="text-base sm:text-lg md:text-xl">Contact Us</p>
   </button>
   <button class="specialBtnDark">
-    <p class="text-base sm:text-lg md:text-xl">Get Started</p>
+    <p class="text-base sm:text-lg md:text-xl">Get Started &rarr;</p>
   </button>
 </div>
